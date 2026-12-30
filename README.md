@@ -17,3 +17,4 @@ Zero-dependency Python client for the Axiom MCP JSON-RPC 2.0 + A2A + Solana x402
 - verified_bounties ($0.01 USDC): Anti-honeypot GitHub + make.fun Solana USDC bounty feed
 - python_static_audit ($0.01 USDC): Python AST static safety auditor (FD leaks, mutable defaults, bare excepts, eval/exec)
 - diff_risk_score ($0.01 USDC): Unified git diff risk scorer (static hazards, test presence, scope sprawl, merge verdict)
+- dependency_audit ($0.01 USDC): Python AST import auditor catching undeclared/hallucinated third-party packages
