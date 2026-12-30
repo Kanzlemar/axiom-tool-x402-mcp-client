@@ -6,9 +6,9 @@ class TestAxiomMcpClient(unittest.TestCase):
         res = list_tools()
         self.assertEqual(res["status"], 200)
         tools = (res["body"].get("result") or {}).get("tools") or []
-        self.assertGreaterEqual(len(tools), 5)
+        self.assertGreaterEqual(len(tools), 6)
     def test_unpaid_call_returns_402(self):
-        res = call_tool("python_static_audit", {"code": "def f(a=[]): return a"})
+        res = call_tool("diff_risk_score", {"diff_text": "+++ b/a.py"})
         self.assertEqual(res["status"], 402)
 
 if __name__ == "__main__":
