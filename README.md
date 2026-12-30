@@ -18,3 +18,4 @@ Zero-dependency Python client for the Axiom MCP JSON-RPC 2.0 + A2A + Solana x402
 - python_static_audit ($0.01 USDC): Python AST static safety auditor (FD leaks, mutable defaults, bare excepts, eval/exec)
 - diff_risk_score ($0.01 USDC): Unified git diff risk scorer (static hazards, test presence, scope sprawl, merge verdict)
 - dependency_audit ($0.01 USDC): Python AST import auditor catching undeclared/hallucinated third-party packages
+- secret_leak_scan ($0.01 USDC): Deterministic ReDoS-free secret and credential leak scanner for code and diffs
